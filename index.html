@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waste-Wise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">
+      <div class="circle"></div>
+      <span>Waste-Wise</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#" class="active" onclick="showPage('home', this)">Home</a></li>
+        <li><a href="#" onclick="showPage('recycle', this)">Recycle</a></li>
+        <li><a href="#" onclick="showPage('why', this)">Why it matters</a></li>
+        <li><a href="#" onclick="showPage('about', this)">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Pages -->
+  <main>
+    <section id="home" class="page visible" style="background-image: url('e-waste\ img.jpg')">
+      <div class="text-box">
+        <h1>Welcome to Waste-Wise</h1>
+        <p>Making recycling simple and impactful.</p>
+      </div>
+    </section>
+
+    <section id="recycle" class="page" style="background-image: url('e-waste\ img.jpg')">
+      <div class="text-box">
+        <h1>Recycle Smarter</h1>
+        <p>Discover how to give waste a second life.</p>
+      </div>
+    </section>
+
+    <section id="why" class="page" style="background-image: url('e-waste\ img.jpg')">
+      <div class="text-box">
+        <h1>Why Recycling Matters</h1>
+        <p>Because the planet deserves better.</p>
+      </div>
+    </section>
+
+    <section id="about" class="page" style="background-image: url('e-waste\ img.jpg')">
+      <div class="text-box">
+        <h1>About Waste-Wise</h1>
+        <p>Our mission is to reduce waste for a greener future.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
